@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/cover-dark.svg">
-  <img src="assets/cover-light.svg" alt="AKA Security on GitHub. Illustration: a map of one road network joining the ai-tc toll plaza, the claude-tools depot, the preflight-skills checkpoint, the oUpdate holding yard and the marketplace gantry." width="100%">
+  <img src="assets/cover-light.svg" alt="AKA Security on GitHub. Illustration: a map of one road network joining the ai-tc toll plaza, the AKA tool kits depot, the preflight-skills checkpoint, the oUpdate holding yard and the marketplace gantry." width="100%">
 </picture>
 
 <p align="center">
@@ -27,10 +27,10 @@ Sensitive-data detection and protection for every tool call, MCP server, and RAG
 | Project | What it is |
 |---|---|
 | **[AI Traffic Control](https://github.com/akasecurity/ai-tc)** (`ai-tc`) | Guardrails for the agent harness: regulated data stays on your machine, and every prompt and tool call is scanned before it runs. ![Community](https://img.shields.io/badge/Community-232F3E?style=flat-square) ![Enterprise](https://img.shields.io/badge/Enterprise-00E0B8?style=flat-square) |
-| **[claude-tools](https://github.com/akasecurity/aka-claude-tools)** | The security defaults Claude Code doesn't ship with: clean context, locked-down credentials, guarded egress, layered onto an isolated profile. ![Community](https://img.shields.io/badge/Community-232F3E?style=flat-square) |
+| **AKA tool kits** | Guards for five coding agents. Each kit stops risky commands and removes known keys and tokens from tool output.<br>[`aka-claude-tools`](https://github.com/akasecurity/aka-claude-tools) for Claude Code, plus a hardened baseline: clean context, locked credentials, guarded egress<br>[`aka-codex-tools`](https://github.com/akasecurity/aka-codex-tools) for Codex<br>[`aka-agy-tools`](https://github.com/akasecurity/aka-agy-tools) for Antigravity<br>[`aka-pi-tools`](https://github.com/akasecurity/aka-pi-tools) for Pi<br>[`aka-opencode-tools`](https://github.com/akasecurity/aka-opencode-tools) for OpenCode<br>![Community](https://img.shields.io/badge/Community-232F3E?style=flat-square) |
 | **[preflight-skills](https://github.com/akasecurity/preflight-skills)** (`preflight`) | A second opinion before you merge: an independent multi-model review crew for coding agents. Report-only, cross-family. Also ships `secure-research`, cited web research spread across several search engines. ![Community](https://img.shields.io/badge/Community-232F3E?style=flat-square) |
 | **[oUpdate](https://github.com/akasecurity/oupdate)** | Recurring, gated dependency updates for a fleet of hosts: supply-chain review before anything is applied. |
-| **[marketplace](https://github.com/akasecurity/marketplace)** | One place to install every AKA Security tool, across Claude Code, Codex, and more. |
+| **[marketplace](https://github.com/akasecurity/marketplace)** | One place to install ai-tc, aka-claude-tools and preflight-skills. |
 
 ## Install
 
